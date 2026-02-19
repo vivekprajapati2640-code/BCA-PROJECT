@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 1 - HTML5 Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>BCA Unit 1: HTML5 & Form Design</h1>
+        <nav>
+            <a href="index.html">← Back to Portfolio</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-container">
+            <h2>Registration Form</h2>
+            <p>Please fill out the details below:</p>
+
+            <form id="unit1Form">
+                <div class="input-group">
+                    <label>Email Address:</label>
+                    <input type="email" placeholder="student@silveroak.edu.in" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Registration Date:</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Semester Number (1-6):</label>
+                    <input type="number" min="1" max="6" placeholder="e.g. 1" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Project</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Silver Oak University - BCA Semester Project</p>
+    </footer>
+
+    <script>
+        // Canvas Requirement logic
+        const canvas = document.getElementById("myCanvas");
+        const ctx = canvas.getContext("2d");
+        ctx.fillStyle = "#007bff";
+        ctx.font = "24px Arial";
+        ctx.fillText("HTML5 Canvas Active", 70, 80);
+        ctx.strokeRect(10, 10, 380, 130);
+    </script>
+</body>
+</html>
